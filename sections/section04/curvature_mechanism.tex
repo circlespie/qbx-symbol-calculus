@@ -1,0 +1,53 @@
+% Direct-input TikZ figure. Compiled with the article; no separate build products.
+% Teal color: #007A87.
+% Cross-sections are schematic; the caption states the first-order rates.
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small,
+  boundary/.style={black,line width=.8pt},
+  reference/.style={gray,dashed,line width=.6pt},
+  wave/.style={draw={rgb,255:red,0;green,122;blue,135},line width=.9pt}]
+\path[use as bounding box] (-2.15,-1.8) rectangle (13.95,1.95);
+% (a) The two waves have the same phase in angle. Increasing the radius
+% increases physical wavelength, with the normal pointing away from the centre.
+\begin{scope}
+\node[anchor=north west] at (-2.1,1.9) {(a)};
+\draw[boundary] plot[domain=-34:34,samples=60] ({2.8*sin(\x)},{2.8*cos(\x)-2.8});
+\draw[reference] plot[domain=-34:34,samples=60] ({3.45*sin(\x)},{3.45*cos(\x)-2.8});
+\draw[wave] plot[domain=-32:32,samples=240]
+  ({(2.92+.08*sin(36*\x))*sin(\x)},{(2.92+.08*sin(36*\x))*cos(\x)-2.8});
+\draw[wave,dashed,opacity=.75] plot[domain=-32:32,samples=240]
+  ({(3.57+.08*sin(36*\x))*sin(\x)},{(3.57+.08*sin(36*\x))*cos(\x)-2.8});
+\draw[->,black,line width=.6pt] (0,0)--(0,.65) node[midway,left] {$\tau$};
+\draw[->,gray] (1.75,.72)--(1.75,1.35) node[above,text=black] {$n$};
+\node at (-.85,-.75) {$|\xi|$};
+\node at (.6,-.72) {$\kappa_\xi$};
+\node at (-.4,1.2) {$|\xi|(1-\tau\kappa_\xi)$};
+\end{scope}
+% (b) Horizontal distance from the faint reference line encodes amplitude.
+% The exterior profile falls faster with outward distance than the interior
+% profile does with inward distance. Both start at the boundary target.
+\begin{scope}[shift={(5.6,0)}]
+\node[anchor=north west] at (-2.1,1.9) {(b)};
+\draw[boundary] plot[domain=-1.65:1.65,samples=60] (\x,{-.16*\x*\x});
+\draw[gray!50,line width=.4pt] (-.95,-1.45)--(-.95,1.45);
+\draw[->,gray] (0,0)--(0,1.55) node[above,text=black] {$n$};
+\draw[wave] plot[domain=0:1.4,samples=80] ({.95*(exp(-2.3*\x)-1)},\x);
+\draw[wave] plot[domain=0:1.4,samples=80] ({.95*(exp(-.7*\x)-1)},{-\x});
+\fill (0,0) circle (1.2pt);
+\node[anchor=west] at (.18,.92) {$|\xi|+\tfrac12\kappa_\perp$};
+\node[anchor=west] at (.18,-1.05) {$|\xi|-\tfrac12\kappa_\perp$};
+\node[anchor=west] at (.7,-.38) {$\kappa_\perp$};
+\end{scope}
+% (c) No transverse curvature: identical exterior and interior envelopes.
+\begin{scope}[shift={(11.2,0)}]
+\node[anchor=north west] at (-2.1,1.9) {(c)};
+\draw[boundary] (-1.65,0)--(1.65,0);
+\draw[gray!50,line width=.4pt] (-.95,-1.45)--(-.95,1.45);
+\draw[->,gray] (0,0)--(0,1.55) node[above,text=black] {$n$};
+\draw[wave] plot[domain=0:1.4,samples=80] ({.95*(exp(-1.5*\x)-1)},\x);
+\draw[wave] plot[domain=0:1.4,samples=80] ({.95*(exp(-1.5*\x)-1)},{-\x});
+\fill (0,0) circle (1.2pt);
+\node[anchor=west] at (.18,.92) {$|\xi|$};
+\node[anchor=west] at (.18,-1.05) {$|\xi|$};
+\node[anchor=west] at (.55,-.35) {$\kappa_\perp=0$};
+\end{scope}
+\end{tikzpicture}

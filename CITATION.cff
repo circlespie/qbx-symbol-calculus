@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper and this verification companion."
+title: "A Symbol Calculus for Quadrature by Expansion: Stability of Two-Sided QBX on Smooth Boundaries"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Wind-Andersen
+    given-names: Erli
+    affiliation: Icahn School of Medicine at Mount Sinai
+license: MIT
+repository-code: "https://github.com/circlespie/qbx-symbol-calculus"
+preferred-citation:
+  type: article
+  title: "A Symbol Calculus for Quadrature by Expansion: Stability of Two-Sided QBX on Smooth Boundaries"
+  authors:
+    - family-names: Wind-Andersen
+      given-names: Erli
+      affiliation: Icahn School of Medicine at Mount Sinai
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:UNASSIGNED"
+      description: "arXiv identifier placeholder"

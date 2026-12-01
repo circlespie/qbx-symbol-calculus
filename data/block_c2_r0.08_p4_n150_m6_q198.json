@@ -1,0 +1,68 @@
+{
+  "c": 2.0,
+  "r": 0.08,
+  "p": 4,
+  "nmax": 150,
+  "m": 6,
+  "nquad": 198,
+  "mpmath_digits": 80,
+  "MPFR_bits": 256,
+  "K_error": 0.011444546018688911,
+  "Dminus_error": 0.4980493650852259,
+  "Dplus_error": 0.4869742443303557,
+  "dominant_n": 92,
+  "overlap_dominant_n": 92,
+  "top_modes": [
+    {
+      "n": 92,
+      "m": 6,
+      "scaled_coefficient": 0.43458395011018053,
+      "normalized_mode_overlap": 0.2880941741019399
+    },
+    {
+      "n": 90,
+      "m": 6,
+      "scaled_coefficient": 0.4323914350586302,
+      "normalized_mode_overlap": 0.28644779115030855
+    },
+    {
+      "n": 94,
+      "m": 6,
+      "scaled_coefficient": 0.4156543203690218,
+      "normalized_mode_overlap": 0.2753011123968699
+    },
+    {
+      "n": 88,
+      "m": 6,
+      "scaled_coefficient": 0.41027549856104545,
+      "normalized_mode_overlap": 0.2712368026129327
+    },
+    {
+      "n": 96,
+      "m": 6,
+      "scaled_coefficient": 0.3773554985066104,
+      "normalized_mode_overlap": 0.2492644270535146
+    },
+    {
+      "n": 86,
+      "m": 6,
+      "scaled_coefficient": 0.3719395470818686,
+      "normalized_mode_overlap": 0.2450763412914153
+    },
+    {
+      "n": 98,
+      "m": 6,
+      "scaled_coefficient": 0.32419019198440324,
+      "normalized_mode_overlap": 0.2131161032310203
+    },
+    {
+      "n": 84,
+      "m": 6,
+      "scaled_coefficient": 0.3226772012927631,
+      "normalized_mode_overlap": 0.21166263872038846
+    }
+  ],
+  "gram_condition": 1.9873606130335024,
+  "singular_vector_surface_norm": 1.0000000000000002,
+  "seconds": 0.9417557716369629
+}

@@ -1,0 +1,33 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{accent}{HTML}{007A87}
+\begin{document}
+\begin{tikzpicture}[>=Latex,font=\small,x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (15.3,6.15);
+\begin{scope}[shift={(4.3,3.05)}]
+\fill[gray!9] (-3.8,-2.8)--plot[domain=-3.8:3.8,samples=80] (\x,{-.08*\x*\x})--(3.8,-2.8)--cycle;
+\draw[gray,line width=.9pt] plot[domain=-3.8:3.8,samples=80] (\x,{-.08*\x*\x});
+\draw[black,dashed,line width=.6pt] (0,1.15) circle (1.15);
+\draw[black,line width=.6pt] (0,-1.15) circle (1.15);
+\draw[accent,line width=2pt] (0,-1.15)--(0,1.15);
+\draw[->,black] (.2,.1)--(.2,.85) node[right] {$n$};
+\fill (0,0) circle (1.6pt) node[left=5pt] {$x\ (s=1)$};
+\fill (0,-1.15) circle (1.5pt) node[left=6pt] {$x-rn\ (s=0)$};
+\fill (0,1.15) circle (1.5pt) node[left=6pt] {$x+rn\ (s=0)$};
+\draw[<->,gray] (1.5,0)--(1.5,1.15) node[midway,right] {$r$};
+\node[gray] at (-2.8,-1.9) {interior};\node[gray] at (-2.8,1.9) {exterior};
+\node[anchor=west] (label) at (2.1,-.1) {the row $\ell_p$ acts on $h(s)$};
+\draw[->,gray] (label.south west)--(.12,-.6);
+\end{scope}
+\begin{scope}[shift={(11.55,3.2)}]
+\draw[gray] (-1.65,-1.7) rectangle (2.8,2.4);
+\draw[gray] (-1.4,-1.2)..controls(0,-.65)and(1.4,-.65)..(2.5,-1.2);
+\draw[black] (.55,-.79)--(.55,1.65);
+\foreach \y/\lab in {-.05/{1},.65/{2},1.35/{3}} {\fill (.55,\y) circle(1.5pt);\node[right=4pt] at (.55,\y) {$t_{\lab}$};}
+\fill (.55,-.79) circle(1.5pt) node[right] {$x$};
+\draw[<->,gray] (-.1,-.05)--(-.1,.65) node[midway,left] {$r$};
+\node[align=center] at (.55,2) {equispaced hedgehog\\check points};
+\end{scope}
+\end{tikzpicture}
+\end{document}

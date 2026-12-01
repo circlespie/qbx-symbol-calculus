@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.cache/
+figures/out/
+sections/**/outputs/
+sections/**/curved_run/
+sections/**/verification/
+sections/**/figures/
+sections/section07/blocks/engine
+LIGHT_REPORT.json
