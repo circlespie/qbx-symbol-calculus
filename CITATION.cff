@@ -12,6 +12,13 @@ authors:
 license: MIT
 repository-code: "https://github.com/circlespie/qbx-symbol-calculus"
 url: "https://github.com/circlespie/qbx-symbol-calculus"
+identifiers:
+  - type: other
+    value: "arXiv:2612.00652"
+    description: "arXiv preprint (math.NA)"
+  - type: url
+    value: "https://arxiv.org/abs/2612.00652"
+    description: "arXiv abstract page"
 preferred-citation:
   type: article
   title: "A Symbol Calculus for Quadrature by Expansion: Stability of Two-Sided QBX on Smooth Boundaries"
@@ -23,8 +30,8 @@ preferred-citation:
   year: 2026
   identifiers:
     - type: other
-      value: "arXiv:UNASSIGNED"
-      description: "arXiv identifier placeholder"
-    - type: other
-      value: "DOI:UNASSIGNED"
-      description: "DOI placeholder; not assigned"
+      value: "arXiv:2612.00652"
+      description: "arXiv preprint (math.NA)"
+    - type: url
+      value: "https://arxiv.org/abs/2612.00652"
+      description: "arXiv abstract page"

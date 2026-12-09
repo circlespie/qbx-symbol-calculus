@@ -7,7 +7,7 @@ Icahn School of Medicine at Mount Sinai
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python: 3.11–3.13](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![checks](https://github.com/circlespie/qbx-symbol-calculus/actions/workflows/checks.yml/badge.svg)](https://github.com/circlespie/qbx-symbol-calculus/actions/workflows/checks.yml)
-[![arXiv: ID pending (placeholder)](https://img.shields.io/badge/arXiv-ID%20pending%20%28placeholder%29-lightgrey.svg)](https://arxiv.org/abs/UNASSIGNED)
+[![arXiv:2612.00652](https://img.shields.io/badge/arXiv-2612.00652-b31b1b.svg)](https://arxiv.org/abs/2612.00652)
 
 ## Summary
 
@@ -154,11 +154,22 @@ Figures 1 and 3 are original TikZ schematics, with no numerical scripts.
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) to cite the paper and this companion. The arXiv
-ID and DOI are explicitly marked **UNASSIGNED**; the arXiv badge links to a
-placeholder, not an existing submission. Replace these fields when identifiers
-are assigned.
+Use [CITATION.cff](CITATION.cff) to cite the paper and this companion, or use
+the BibTeX entry below:
 
+```bibtex
+@misc{windandersen2026qbx,
+  author        = {Erli Wind-Andersen},
+  title         = {A Symbol Calculus for Quadrature by Expansion: Stability of Two-Sided QBX on Smooth Boundaries},
+  year          = {2026},
+  eprint        = {2612.00652},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NA},
+  url           = {https://arxiv.org/abs/2612.00652}
+}
+```
+
+Preprint: https://arxiv.org/abs/2612.00652.
 Repository: https://github.com/circlespie/qbx-symbol-calculus.
 
 ## License
